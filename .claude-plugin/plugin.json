@@ -1,0 +1,10 @@
+{
+  "name": "validly",
+  "version": "0.1.0",
+  "description": "Turn an AI result into an implementation story a person can verify step by step, published in Validly.",
+  "homepage": "https://validly-ai.app",
+  "repository": "https://github.com/stbau04/validly-ai",
+  "license": "MIT",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

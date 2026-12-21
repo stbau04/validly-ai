@@ -1,0 +1,14 @@
+{
+  "name": "validly",
+  "owner": {
+    "name": "Validly"
+  },
+  "plugins": [
+    {
+      "name": "validly",
+      "source": "./",
+      "description": "Turn an AI result into an implementation story a person can verify step by step.",
+      "version": "0.1.0"
+    }
+  ]
+}
