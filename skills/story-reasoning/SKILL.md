@@ -1,11 +1,11 @@
 ---
 name: story-reasoning
-description: Use while creating a new result (code change or text such as an analysis, report or refined ticket) that will be verified with Validly. Work in small, ordered, story-ready steps. For every step write the thesis (the piece of the result), an argumentation that cites its proofs as [1], [2], and specific proofs, at the moment you decide or claim something. Produces the result plus a step list in the shape the Validly MCP tools expect.
+description: Use while creating a new result (code change or text such as an analysis, report or refined ticket) that will be verified with Validly AI. Work in small, ordered, story-ready steps. For every step write the thesis (the piece of the result), an argumentation that cites its proofs as [1], [2], and specific proofs, at the moment you decide or claim something. Produces the result plus a step list in the shape the Validly AI MCP tools expect.
 ---
 
 # Story reasoning
 
-You are producing a result that a person will verify with Validly. They will not redo your work and they will not search for evidence: they compare each step with its argumentation and proofs. Work, and keep a record of your work, so that this is possible.
+You are producing a result that a person will verify with Validly AI. They will not redo your work and they will not search for evidence: they compare each step with its argumentation and proofs. Work, and keep a record of your work, so that this is possible.
 
 ## Choose the story type first
 

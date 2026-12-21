@@ -1,13 +1,13 @@
 ---
 name: story-creation
-description: Use when a story with its step list from story-reasoning or story-reverse-engineering is ready to go to review. Publishes it in Validly through the MCP tools (create_story, add_steps, get_proof_checks, finalize_story), fixes proofs that could not be confirmed, and hands the reviewer link back to the user.
+description: Use when a story with its step list from story-reasoning or story-reverse-engineering is ready to go to review. Publishes it in Validly AI through the MCP tools (create_story, add_steps, get_proof_checks, finalize_story), fixes proofs that could not be confirmed, and hands the reviewer link back to the user.
 ---
 
 # Story creation
 
-Publish a ready story in Validly and return the reviewer link.
+Publish a ready story in Validly AI and return the reviewer link.
 
-Requires the Validly MCP server (tools `create_story`, `add_steps`, `get_proof_checks`, `finalize_story`). It logs in through the browser: the first call opens a page where the account allows the agent. If the tools are not available, tell the user that the Validly plugin or MCP server needs to be connected and stop.
+Requires the Validly AI MCP server (tools `create_story`, `add_steps`, `get_proof_checks`, `finalize_story`). It logs in through the browser: the first call opens a page where the account allows the agent. If the tools are not available, tell the user that the Validly AI plugin or MCP server needs to be connected and stop.
 
 ## Steps
 

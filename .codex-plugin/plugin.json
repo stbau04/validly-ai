@@ -1,13 +1,13 @@
 {
-  "name": "validly",
+  "name": "validly-ai",
   "version": "0.1.0",
-  "description": "Turn an AI result into an implementation story a person can verify step by step, published in Validly.",
+  "description": "Turn an AI result into an implementation story a person can verify step by step, published in Validly AI.",
   "homepage": "https://validly-ai.app",
   "repository": "https://github.com/stbau04/validly-ai",
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "interface": {
-    "displayName": "Validly",
+    "displayName": "Validly AI",
     "shortDescription": "Publish AI results as stories a person can verify",
     "category": "Productivity"
   }
