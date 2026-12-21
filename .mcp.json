@@ -2,7 +2,7 @@
   "mcpServers": {
     "validly": {
       "type": "http",
-      "url": "${VALIDLY_URL:-https://validly-ai.app}/mcp"
+      "url": "https://validly-ai.app/mcp"
     }
   }
 }

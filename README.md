@@ -40,8 +40,6 @@ gemini extensions install https://github.com/stbau04/validly-ai
 | `story-results` | Read back a story's checks and flags, and revise it |
 
 The plugin connects to the Validly MCP server at `https://validly-ai.app/mcp`.
-To use a self-hosted Validly, set `VALIDLY_URL` (Claude Code and Codex), or edit
-the URL in `.mcp.cursor.json` (Cursor) or `gemini-extension.json` (Gemini CLI).
 
 ## License
 
