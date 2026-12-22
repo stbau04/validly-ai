@@ -1,11 +1,11 @@
 ---
 name: story-reverse-engineering
-description: Use when a result already exists (a pull request, report, analysis or refined ticket made by an AI or a person without the story-reasoning skill) and should be verified with Validly. Analyses the finished result, works out the ordered steps, writes thesis and argumentation per step, finds specific proof for each in the available material, and marks steps that cannot be backed. Produces the same story and step list as story-reasoning.
+description: Use when a result already exists (a pull request, report, analysis or refined ticket made by an AI or a person without the story-reasoning skill) and should be verified with Validly AI. Analyses the finished result, works out the ordered steps, writes thesis and argumentation per step, finds specific proof for each in the available material, and marks steps that cannot be backed. Produces the same story and step list as story-reasoning.
 ---
 
 # Story reverse-engineering
 
-A finished result needs to be verified. Nobody recorded the steps while it was made. Reconstruct them, faithfully, with proof, so a person can verify the result one step at a time in Validly.
+A finished result needs to be verified. Nobody recorded the steps while it was made. Reconstruct them, faithfully, with proof, so a person can verify the result one step at a time in Validly AI.
 
 Read the **story-reasoning** skill first: the story types (`text`, `code`), the format of thesis and argumentation, the proof kinds and which of them are checked are the same here.
 

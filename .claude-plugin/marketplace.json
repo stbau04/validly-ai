@@ -1,11 +1,11 @@
 {
-  "name": "validly",
+  "name": "validly-ai",
   "owner": {
-    "name": "Validly"
+    "name": "Validly AI"
   },
   "plugins": [
     {
-      "name": "validly",
+      "name": "validly-ai",
       "source": "./",
       "description": "Turn an AI result into an implementation story a person can verify step by step.",
       "version": "0.1.0"

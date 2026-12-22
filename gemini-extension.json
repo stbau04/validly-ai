@@ -1,9 +1,9 @@
 {
-  "name": "validly",
+  "name": "validly-ai",
   "version": "0.1.0",
-  "description": "Turn an AI result into an implementation story a person can verify step by step, published in Validly.",
+  "description": "Turn an AI result into an implementation story a person can verify step by step, published in Validly AI.",
   "mcpServers": {
-    "validly": {
+    "validly-ai": {
       "httpUrl": "https://validly-ai.app/mcp"
     }
   }

@@ -1,13 +1,13 @@
 ---
 name: story-results
-description: Use when the agent or the user wants to know how a Validly verification went. Fetches the result through the MCP tools (get_story_result, get_proof_checks, get_story, get_step_history, list_stories), reports status, progress, flagged steps with the reviewer's comments and unconfirmed proofs, and, if asked, fixes the flagged steps with revise_steps so they can be verified again.
+description: Use when the agent or the user wants to know how a Validly AI verification went. Fetches the result through the MCP tools (get_story_result, get_proof_checks, get_story, get_step_history, list_stories), reports status, progress, flagged steps with the reviewer's comments and unconfirmed proofs, and, if asked, fixes the flagged steps with revise_steps so they can be verified again.
 ---
 
 # Story results
 
 Find out how the verification of a story went and, if asked, act on it.
 
-Requires the Validly MCP server (tools `get_story_result`, `get_proof_checks`, `get_story`, `get_step_history`, `list_stories`, `revise_steps`; `get_final_result` for the finished result).
+Requires the Validly AI MCP server (tools `get_story_result`, `get_proof_checks`, `get_story`, `get_step_history`, `list_stories`, `revise_steps`; `get_final_result` for the finished result).
 
 ## 1. Find the story
 
